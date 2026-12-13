@@ -20,7 +20,7 @@ mall-movement-tracking/
 │   ├── routers/            # API route handlers
 │   ├── schemas/            # Pydantic models
 │   └── services/           # Business logic
-├── config/                 # Configuration files
+├── config/                 # Configuration files  
 │   ├── project_config.yaml
 │   └── secrets_template.yaml
 ├── data/                   # Data storage
