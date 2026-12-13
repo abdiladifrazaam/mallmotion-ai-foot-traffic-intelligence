@@ -5,7 +5,7 @@ A comprehensive machine learning project for tracking and analyzing customer mov
 ## 🎯 Project Overview
 
 This project analyzes customer movement data to: 
-- **Predict next zone visits** using classification models
+- **Predict next zone visits** using classification models 
 - **Cluster customer behavior patterns** using unsupervised learning
 - **Forecast traffic patterns** using time series models
 - **Visualize insights** through interactive Streamlit dashboards
